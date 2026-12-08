@@ -1,14 +1,14 @@
-# Hamza AI Studio
+# Hamza Creative Studio
 
-An original frontend-only browser tools studio built with HTML, CSS, and vanilla JavaScript.
+An original, frontend-only collection of practical browser tools, built with HTML, CSS, and vanilla JavaScript.
 
 ## First release
-- Responsive landing page for mobile, tablet, and desktop
+- Responsive website for mobile, tablet, and desktop
 - Word counter with character count and estimated reading time
 - Uppercase, lowercase, and title-case converter
 - Random HEX color generator
 - Browser-side password generator
-- No paid AI API, backend, account system, or external AI service required
+- No backend, account system, or external service required
 
 ## Run locally
 Open `index.html` in a modern browser. For development, use VS Code with Live Server.
@@ -19,4 +19,4 @@ Import this GitHub repository into Vercel:
 - Build Command: leave empty
 - Output Directory: .
 
-This is a browser-based utilities project. It does not generate AI images, videos, or AI responses. No AI API is connected.
+All tools run in the user's browser. The project is a practical digital tools studio, not an AI generation service.
