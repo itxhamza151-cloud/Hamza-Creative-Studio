@@ -8,6 +8,7 @@ An original, frontend-only collection of practical browser tools, built with HTM
 - Uppercase, lowercase, and title-case converter
 - Random HEX color generator
 - Browser-side password generator
+- Quick Notes with local browser storage and text-file download
 - No backend, account system, or external service required
 
 ## Run locally
